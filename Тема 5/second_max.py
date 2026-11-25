@@ -15,16 +15,13 @@ class BinaryTree:
             if node is None:
                 return Node(x)
             current = node
-            lst = []
             while True:
                 if x < current.data:
-                    lst.append(current)
                     if current.left is None:
                         current.left = Node(x)
                         break 
                     current = current.left
                 elif x > current.data:
-                    lst.append(current)
                     if current.right is None:
                         current.right = Node(x)
                         break 
