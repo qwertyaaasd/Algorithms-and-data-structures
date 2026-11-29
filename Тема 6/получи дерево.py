@@ -9,7 +9,6 @@ def dfs(start):
             dfs(v)
 
 
-
 n, m = map(int, input().split())
 
 graph = {i + 1: set() for i in range(n)}
