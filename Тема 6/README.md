@@ -22,7 +22,7 @@
 ``` py
 YES
 ```
-[Решение](Тема 6/проверка на ориентированность.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Истоки и стоки
@@ -57,7 +57,7 @@ YES
 4
 5
 ```
-[Решение](sources_sinks.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Полный граф
@@ -97,7 +97,7 @@ YES
 ``` py
 YES
 ```
-[Решение](complete_graph.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Обход в глубину
@@ -122,7 +122,7 @@ YES
 ``` py
 3
 ```
-[Решение](dfs.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Компоненты связности
@@ -154,7 +154,7 @@ YES
 1
 6
 ```
-[Решение](components.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Есть ли цикл?
@@ -190,7 +190,7 @@ YES
 ``` py
 1
 ```
-[Решение](has_cycle.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Дерево?
@@ -214,7 +214,7 @@ YES
 ``` py
 YES
 ```
-[Решение](is_tree.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Путь
@@ -247,7 +247,7 @@ YES
 3
 3 2 1 5
 ```
-[Решение](path.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Один конь
@@ -278,7 +278,7 @@ YES
 3 2
 5 1
 ```
-[Решение](knight.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Топологическая сортировка
@@ -316,7 +316,7 @@ NO
 ``` py
 YES
 ```
-[Решение](topsort_check.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Получи дерево
@@ -346,7 +346,7 @@ YES
 2 3
 3 4
 ```
-[Решение](spanning_tree.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
 
 # Банкет
@@ -371,5 +371,5 @@ YES
 YES
 1
 ```
-[Решение](banquet.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/edit/main/%D0%A2%D0%B5%D0%BC%D0%B0%206/README.md)
 ---
