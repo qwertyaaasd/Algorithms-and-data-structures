@@ -4,7 +4,7 @@ def dfs(start):
         return
     for v in graph[start]:
         if color[v] == 0:
-            color[v] = n + 1 - color[start]
+            color[v] = 3 - color[start]
             dfs(v)
             if flag:
                 return
