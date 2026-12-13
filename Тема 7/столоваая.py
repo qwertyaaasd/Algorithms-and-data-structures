@@ -8,8 +8,6 @@ def dj(graph, s):
     heapq.heappush(pq, (0, s))
     while pq:
         d, v = heapq.heappop(pq)
-        # if v == end:
-        #     return dist[v]
 
         if d > dist[v]:
             continue
