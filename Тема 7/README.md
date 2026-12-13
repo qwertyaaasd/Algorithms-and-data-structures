@@ -55,7 +55,7 @@
 ``` py
 18 0 5 2 8
 ```
-[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/алгоритм%20дейкстры%20за%20m%20log%20n.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/дейкстра%20elogv.py)
 ---
 
 # Дейкстра: восстановление пути
@@ -80,7 +80,7 @@
 ``` py
 3
 ```
-[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/дейкстра%20восстановление%20пути.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/дейкстра%20восстановление%20путей.py)
 ---
 
 # Заправки
@@ -281,5 +281,5 @@
 ``` py
 1
 ```
-[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/столовая.py)
+[Решение](https://github.com/qwertyaaasd/Algorithms-and-data-structures/blob/main/Тема%207/столоваая.py)
 ---
